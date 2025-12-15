@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.guessnumba.GuessNumbaFragment">
+
+    <RadioGroup
+        android:id="@+id/game_mode_group"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp">
+
+        <RadioButton
+            android:id="@+id/user_guesses_mode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You Guess" />
+
+        <RadioButton
+            android:id="@+id/computer_guesses_mode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Computer Guesses" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/new_game_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="New Game"
+        app:layout_constraintTop_toBottomOf="@+id/game_mode_group"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/user_guess_high_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="High Score (Fewest Guesses): -"
+        app:layout_constraintTop_toBottomOf="@+id/new_game_button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/computer_guess_high_score"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="High Score (Most Guesses): -"
+        app:layout_constraintTop_toBottomOf="@+id/new_game_button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"
+        android:visibility="gone" />
+
+    <!-- User Guessing UI -->
+    <LinearLayout
+        android:id="@+id/user_guess_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@+id/user_guess_high_score">
+
+        <TextView
+            android:id="@+id/user_guess_instruction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I'm thinking of a number between 1 and 100." />
+
+        <EditText
+            android:id="@+id/user_guess_input"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="number"
+            android:textAlignment="center" />
+
+        <Button
+            android:id="@+id/submit_guess_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit Guess" />
+
+        <TextView
+            android:id="@+id/user_guess_feedback"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- Computer Guessing UI -->
+    <LinearLayout
+        android:id="@+id/computer_guess_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@+id/computer_guess_high_score">
+
+        <TextView
+            android:id="@+id/computer_guess_instruction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Think of a number between 1 and 100. I will guess it."
+            android:textAlignment="center" />
+
+        <TextView
+            android:id="@+id/computer_guess_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAlignment="center" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/higher_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Higher" />
+
+            <Button
+                android:id="@+id/lower_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lower" />
+
+            <Button
+                android:id="@+id/correct_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Correct" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/start_computer_guess_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

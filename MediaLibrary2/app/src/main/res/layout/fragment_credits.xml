@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.credits.CreditsFragment">
+
+    <TextView
+        android:id="@+id/blank_edit_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="App by Ethan Gilles"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/guess_the_number_instructions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="How to Play Guess the Number:\n\nUser Guesses Mode:\n1.
+        The computer thinks of a number between 1 and 100.\n2.
+        Enter your guess in the text box and submit.\n3.
+         The computer will tell you if your guess is too high or too low.\n4.
+         Keep guessing until you find the number!
+         Try to get the lowest score.\n\nComputer Guesses Mode:\n1.
+         Think of a number between 1 and 100.\n2.
+          The computer will guess a number.\n3.
+          Tell the computer if its guess is higher, lower, or correct.\n4.
+          The computer will keep guessing until it finds your number. See how many guesses the computer can get up to."
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/blank_edit_text"
+        tools:ignore="HardcodedText" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

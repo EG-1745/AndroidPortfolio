@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MediaLibrary</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_about_me">About Me</string>
+    <string name="menu_mad_libs">Mad Libs</string>
+    <string name="menu_scifi_name_gen">Sci-Fi Name Generator</string>
+    <string name="menu_guess_numba">Guess The Number</string>
+
+    <string name="appearance_header">Appearance</string>
+    <string name="dark_mode_title">Dark Mode</string>
+    <string name="dark_mode_summary">Enable or disable dark mode</string>
+
+    <string name="about_me_title">ƖƧ ƦЄƛԼƖƬƳ ƦЄƛԼ?</string>
+    <string name="about_me_name">ЄƬӇƛƝ ƓƖԼԼЄƧ</string>
+    <string name="about_me_bio">Ɩ ԼƖƘЄ ƬƠ ƤԼƛƳ ƬƠ MЄƧƧ ƜƖƬӇ ƇƠMPƲƬЄƦƧ. ƤԼƛƳ ƔƖƊЄƠ ƓƛMЄƧ. ԼЄƛƦƝƖƝƓ ƛƝƳƬӇƖƝƓ ƇƳƁЄƦƧЄƇƲƦƖƬƳ</string>
+    <string name="technical_skills">ƬЄƇӇƝƖƇƛԼ ƧƘƖԼԼƧ</string>
+    <string name="skills_list">ƝЄƬƜƠƦƘƖƓƝ, ƤƳƬӇƠƝ, ʆƛƔƛ, ƛƝƊƦƠƖƊ, ƁƛƧӇ ƧƇƦƖƤƬƖƝƓ, ԼƖƝƲҲ, ƝMƛƤ, ƑƲƧƖƠƝ360</string>
+    <string name="about_me_image_1">An image of a computer</string>
+    <string name="about_me_image_2">The android mascot</string>
+</resources>

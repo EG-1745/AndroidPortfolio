@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_about_me">
+
+    <fragment
+        android:id="@+id/nav_about_me"
+        android:name="com.example.medialibrary.ui.Aboutme.AboutMeFragment"
+        android:label="@string/menu_about_me"
+        tools:layout="@layout/fragment_about_me" />
+
+    <fragment
+        android:id="@+id/nav_mad_libs"
+        android:name="com.example.medialibrary.ui.Madlib.MadLibsFragment"
+        android:label="@string/menu_mad_libs"
+        tools:layout="@layout/fragment_mad_libs" />
+
+    <fragment
+        android:id="@+id/nav_scifi_name_gen"
+        android:name="com.example.medialibrary.ui.SciFi.ScifiNameGenFragment"
+        android:label="@string/menu_scifi_name_gen"
+        tools:layout="@layout/fragment_scifi_name_gen" />
+
+    <fragment
+        android:id="@+id/nav_guess_numba"
+        android:name="com.example.medialibrary.ui.guessnumba.GuessNumbaFragment"
+        android:label="@string/menu_guess_numba"
+        tools:layout="@layout/fragment_guess_numba" />
+
+    <fragment
+        android:id="@+id/nav_credits"
+        android:name="com.example.medialibrary.ui.credits.CreditsFragment"
+        android:label="Credits"
+        tools:layout="@layout/fragment_credits" />
+
+    <fragment
+        android:id="@+id/action_settings"
+        android:name="com.example.medialibrary.ui.settings.SettingsFragment"
+        android:label="@string/action_settings" />
+
+</navigation>
